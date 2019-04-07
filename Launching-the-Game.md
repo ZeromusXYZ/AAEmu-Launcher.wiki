@@ -5,6 +5,8 @@ To launch your game, you need to provide your username and password of the serve
 After entering the user credentials, simply press the green `Play` button
 ![Image](https://github.com/ZeromusXYZ/AAEmu-Launcher/raw/master/wiki/wiki-login-user.jpg)
 
+Other than `Play`, this button can also show `Offline` or `Update`
+
 ### Server Offline
 If the button displays `Offline`, this means that the login server you provided is not running or unreachable.
 You can still attempt to run the game however, but you will likely not be able to actually play it with the server offline.
