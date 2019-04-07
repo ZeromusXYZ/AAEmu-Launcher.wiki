@@ -57,3 +57,13 @@ Setting this to a language that isn't supported by the client you are starting, 
 When checked, `Hide Splash Screen` will do exactly what you expect it will do. It will make it so the game client won't show the splash-screen when it's starting. This has no effect on startup times, so there isn't really any use of putting this option on unless you really hate splash-screens.
 
 ### Skip Intro
+When checked, `Skip Intro` will make the game client skip the intro movie you get the first time you run the game. This will _not_ skip the intro splash screens of the game itself like the XLGames/MailRu/Trion logos. This option is only useful after you have deleted your settings for troubleshooting. It doesn't hurt to leave it on however.
+
+### Allow updates
+When checked, `Allow updates` will do exactly that. It will allow the launcher to check for and install updates.
+By default this is grayed out however and is only enabled if you starting the launcher from a configuration file provided by your game server host, or launching it directly from your game server's website. Even if a custom configuration file is provided by your game server host. This feature might not be enabled. Please consult the server admin for more information.
+
+## Save
+When everything is set up you can press the save button and proceed to [Launching the Game](Launching-the-Game)
+
+
