@@ -1,11 +1,14 @@
 ## Starting the game
 
 ### Username and Password
-To launch your game, you need to provide your username and password of the server you are trying to connect to. The default here is Username `Test` with password `test` already filled in. This is what is used as default for the AAEmu project.
-After entering the user credentials, simply press the green `Play` button
+To launch your game, you need to provide your username and password of the server you are trying to connect to. The default here is Username `test` with password `test` already filled in. This is what is used as default for the AAEmu project.
+After entering the user credentials, simply press the green `Play` button. When starting the game, the launcher will minimize itself (it will not close on it's own).
+
 ![Image](https://github.com/ZeromusXYZ/AAEmu-Launcher/raw/master/wiki/wiki-login-user.jpg)
 
 Other than `Play`, this button can also show `Offline` or `Update`
+
+
 
 ### Server Offline
 If the button displays `Offline`, this means that the login server you provided is not running or unreachable.
@@ -29,5 +32,30 @@ If it happens, the updater will jump to the `Initialize game client for update`.
 After the update is complete you should be able to press `Play` to start your game.
 
 
-## Troubleshooting
 
+## Troubleshooting and Miscellaneous
+
+### Closing the launcher
+To close the launcher, click on the `AAEmu Icon button` on the top-right to open the launcher's `main menu` and select `Close` from there.
+
+### Launcher Language
+On the top-right of the launcher there are two buttons, the one on the right contains the launcher's `main menu`, and the `flag button` to the left of it is to change the language of the launcher itself.
+This language has no effect on the language of the game client you want to start.
+
+![Image](https://github.com/ZeromusXYZ/AAEmu-Launcher/raw/master/wiki/wiki-login-language.jpg)
+
+### Troubleshooting Menu
+In the launcher's `main menu` there is a sub-menu called `Troubleshooting` that has the following items.
+- Delete Game Settings
+    - This will delete all of the basic game settings like video/audio/language settings
+- Delete Shader Cache
+    - This will delete all shader cache files from the game client
+- Force Patch Update
+    - Force the launcher to check for updates
+- Force Patch Skip
+    - Force the launcher to assume the game client is up to date and force the `Play` button to appear
+
+### Debug Mode
+You can enable the launcher's `debug mode` by double-clicking on the AAEmu main menu button. 
+This is only intended for developers or troubleshooting specific problems.
+Debug mode will allow you to edit what arguments are sent to the game client. It will also prompt you with the game's exitcode if it was different from 0 or -1 when it closes.
