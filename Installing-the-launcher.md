@@ -19,4 +19,4 @@ This is normal behavior as the program is not signed and doesn't have a publishe
 To go further if you are getting the **Windows Defender SmartScreen** popup, press the `More info` link and then pick run anyway.
 ![Image](https://github.com/ZeromusXYZ/AAEmu-Launcher/raw/master/wiki/wiki-run-protect2.png)
 
-Next you can proceed to `Configuring the launcher`
+Next you can proceed to [Configuring the launcher](Configuring-the-launcher)
