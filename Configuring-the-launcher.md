@@ -45,7 +45,7 @@ Below is a explanation of what the other settings do on the middle/right of the 
 ### Save Credentials
 When checked, `Save Credentials` will make it so the launcher will save your used usernames and password you used to launch a game with. Only the password of the last used username is saved. _(do keep in mind that passwords are stored in plaintext as of this time, which is in a way a security risk)_
 
-### Client Locale/Language
+### Update Locale and Language
 When checked, `Update Locale` will update your game's `system.cfg` to the specified language.
 
 ![Image](https://github.com/ZeromusXYZ/AAEmu-Launcher/raw/master/wiki/wiki-setup-locale.jpg)
