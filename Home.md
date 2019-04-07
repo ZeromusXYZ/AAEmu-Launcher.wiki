@@ -5,7 +5,7 @@ The AAEmu-Launcher is a program that helps you with starting and connecting your
 Guides for end-users:
 - [Installing the launcher](Installing-the-launcher)
 - [Configuring your launcher](Configuring-the-launcher)
-- |Launching the game](Launching-the-Game)
+- [Launching the game](Launching-the-Game)
 
 Guides for developers:
 - Creating a custom config file (.aelcf)
