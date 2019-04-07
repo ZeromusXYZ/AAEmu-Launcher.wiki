@@ -47,7 +47,7 @@ This language has no effect on the language of the game client you want to start
 ### Troubleshooting Menu
 In the launcher's `main menu` there is a sub-menu called `Troubleshooting` that has the following items.
 - Delete Game Settings
-    - This will delete all of the basic game settings like video/audio/language settings
+    - This will delete all of the basic game settings like video/audio/language settings. As a result when no settings file is found, the launcher will create a default one using DirectX11 1280x768 Windowed mode
 - Delete Shader Cache
     - This will delete all shader cache files from the game client
 - Force Patch Update
