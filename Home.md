@@ -1,6 +1,7 @@
 # Welcome to the AAEmu-Launcher wiki!
 
 The AAEmu-Launcher is a program that helps you with starting and connecting your game to your [AAEmu](https://github.com/atel0/AAEmu) or other compatible servers.
+You can use this Wiki to get started, or if you have any problems or want to know more, you can also ask me on [Discord](https://discord.gg/GhVfDtK) for help.
 
 Guides for end-users:
 - [Installing the launcher](Installing-the-launcher)
